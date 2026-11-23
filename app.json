@@ -1,0 +1,42 @@
+{
+  "expo": {
+    "name": "StudyMate",
+    "slug": "studymate",
+    "scheme": "studymate",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "splash": {
+      "backgroundColor": "#6C4CF1"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.studymate.app"
+    },
+    "android": {
+      "package": "com.studymate.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#6C4CF1",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-sqlite",
+      "expo-notifications",
+      "expo-document-picker"
+    ],
+    "experiments": {
+      "typedRoutes": false
+    }
+  }
+}
